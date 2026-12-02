@@ -1,0 +1,310 @@
+{
+ "name": "408 New York Ave",
+ "status": "v2: scaled up after Nate said it's bigger; layout from Nate's answers",
+ "notes": "Stoop + front terrace, door into the open living/dining/kitchen (kitchen on the right). Hall off the left side of the kitchen: closet + W/D and bath 1 on the left; at the corner, bedroom 3 with bath 2 beside it (shared wall); two similar-size bedrooms at the back, the left (main) one with a French door to the big back terrace. Garage underneath; terraces not counted.",
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living / dining",
+   "x": 0,
+   "y": 0,
+   "w": 5.6,
+   "h": 4.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "open plan ~4.5 x 6 m incl. kitchen; tall curtained window + small window; door 2.0 m high for scale",
+   "windows": [
+    [
+     "top",
+     3.2,
+     1.0
+    ],
+    [
+     "left",
+     1.4,
+     0.8
+    ]
+   ],
+   "area_m2": 22.4
+  },
+  {
+   "id": "dining",
+   "name": "Dining",
+   "x": 2.8,
+   "y": 4.0,
+   "w": 2.8,
+   "h": 3.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "part of the open living/dining/kitchen",
+   "open": [
+    "top",
+    "left"
+   ],
+   "area_m2": 8.4
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 0,
+   "y": 4.0,
+   "w": 2.8,
+   "h": 3.0,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "L-kitchen ~3.5 m run: range 0.76, DW, fridge; sink window onto neighbouring brick",
+   "open": [
+    "top",
+    "right"
+   ],
+   "windows": [
+    [
+     "left",
+     1.2,
+     0.7
+    ]
+   ],
+   "area_m2": 8.4
+  },
+  {
+   "id": "hall1",
+   "name": "Hall",
+   "x": 4.6,
+   "y": 7.0,
+   "w": 1.0,
+   "h": 6.6,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "~1.0-1.1 m wide; thermostat; window at the far end",
+   "open": [
+    "top"
+   ],
+   "area_m2": 6.6
+  },
+  {
+   "id": "closet",
+   "name": "Closet",
+   "x": 5.6,
+   "y": 7.0,
+   "w": 0.8,
+   "h": 0.8,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "hall closet",
+   "area_m2": 0.6
+  },
+  {
+   "id": "wd",
+   "name": "W/D",
+   "x": 6.4,
+   "y": 7.0,
+   "w": 0.8,
+   "h": 0.8,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "stacked washer/dryer in a recess with a barn door",
+   "area_m2": 0.6
+  },
+  {
+   "id": "bath1",
+   "name": "Bath 1",
+   "x": 5.6,
+   "y": 7.8,
+   "w": 1.8,
+   "h": 2.4,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "on the left (Nate); glass shower ~1.5 m, vanity, toilet, no window",
+   "doors": [
+    [
+     "left",
+     0.8,
+     0.75
+    ]
+   ],
+   "area_m2": 4.3
+  },
+  {
+   "id": "br_side",
+   "name": "Bedroom 3 (small)",
+   "x": 1.8,
+   "y": 9.6,
+   "w": 2.8,
+   "h": 3.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "small third bedroom, off the corner of the hall next to bath 2 (Nate); one double-hung window",
+   "windows": [],
+   "doors": [
+    [
+     "bottom",
+     1.0,
+     0.8
+    ]
+   ],
+   "area_m2": 8.4
+  },
+  {
+   "id": "hall2",
+   "name": "Hall",
+   "x": 0.4,
+   "y": 12.6,
+   "w": 4.2,
+   "h": 1.0,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "around the corner",
+   "open": [
+    "right"
+   ],
+   "area_m2": 4.2
+  },
+  {
+   "id": "bath2",
+   "name": "Bath 2",
+   "x": 0,
+   "y": 10.2,
+   "w": 1.8,
+   "h": 2.4,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "shares a wall with bedroom 3 (Nate); shower, vanity, window",
+   "windows": [
+    [
+     "left",
+     1.0,
+     0.6
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     0.6,
+     0.75
+    ]
+   ],
+   "area_m2": 4.3
+  },
+  {
+   "id": "br2",
+   "name": "Bedroom 2",
+   "x": 0,
+   "y": 13.6,
+   "w": 3.9,
+   "h": 4.4,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "back right; about the same size as the main bedroom (Nate); corner windows, sliding closet",
+   "windows": [
+    [
+     "left",
+     1.2,
+     0.8
+    ],
+    [
+     "bottom",
+     1.0,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "top",
+     1.8,
+     0.8
+    ]
+   ],
+   "area_m2": 17.2
+  },
+  {
+   "id": "br_main",
+   "name": "Main bedroom",
+   "x": 3.9,
+   "y": 13.6,
+   "w": 3.9,
+   "h": 4.4,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "back left, 'really big', French door to the back terrace; about the same size as bedroom 2 (Nate)",
+   "windows": [
+    [
+     "right",
+     1.5,
+     0.8
+    ],
+    [
+     "bottom",
+     0.6,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "top",
+     0.75,
+     0.8
+    ],
+    [
+     "bottom",
+     2.2,
+     0.9
+    ]
+   ],
+   "area_m2": 17.2
+  }
+ ],
+ "entrance": {
+  "room": "living",
+  "side": "top",
+  "at": 0.8
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 59.9,
+   "likely": 81.9,
+   "high": 107.4
+  },
+  "total_m2": {
+   "low": 76.7,
+   "likely": 102.6,
+   "high": 133.4
+  },
+  "gross_m2": {
+   "low": 82.8,
+   "likely": 110.9,
+   "high": 144.1
+  },
+  "usable_sqft": 882,
+  "gross_sqft": 1193
+ }
+}

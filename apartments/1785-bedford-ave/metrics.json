@@ -1,0 +1,18 @@
+{
+ "name": "1785 Bedford Ave (IMG_2867)",
+ "bedrooms": 2,
+ "bathrooms": 1,
+ "usable_m2": 57.1,
+ "usable_range_m2": [
+  41.3,
+  75.5
+ ],
+ "total_m2": 71.7,
+ "gross_m2": 77.4,
+ "usable_sqft": 615,
+ "gross_sqft": 833,
+ "usable_pct": 80,
+ "living_kitchen_m2": 37.3,
+ "largest_bedroom_m2": 10.2,
+ "smallest_bedroom_m2": 9.6
+}

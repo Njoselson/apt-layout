@@ -1,0 +1,203 @@
+{
+ "name": "890 New York Ave, garden level",
+ "status": "topology from Nate's answers + Sonnet frame trace; sizes from reference objects",
+ "notes": "Enter into the front bay-window living room. Behind it the open kitchen/dining (W/D, room for a table). Walking through the kitchen, the full bath is on the left. Beyond: a short hall with the half bath, the big bedroom (bay onto the side yard, door toward the kitchen) and the small back bedroom with a barred door to the private backyard.",
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living (bay)",
+   "x": 0,
+   "y": 0,
+   "w": 5.4,
+   "h": 3.9,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "3-window bay (~0.8 m each, ~2.4 m across) on the street; closet; parquet with inlay border",
+   "windows": [
+    [
+     "top",
+     1.5,
+     2.4
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     1.2,
+     1.0
+    ]
+   ],
+   "area_m2": 21.1
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen / dining",
+   "x": 0,
+   "y": 3.9,
+   "w": 3.4,
+   "h": 5.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "white shaker L-kitchen ~3.0 m run, range 0.76, fridge ~0.8, stacked W/D ~0.69; room for a dining table; no window seen",
+   "area_m2": 17.0,
+   "doors": [
+    [
+     "top",
+     1.2,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "bath",
+   "name": "Bath (full)",
+   "x": 3.4,
+   "y": 4.5,
+   "w": 1.6,
+   "h": 2.4,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "on the left walking through the kitchen (Nate); tub 1.5 m + rain shower, marble tile, no window",
+   "doors": [
+    [
+     "left",
+     0.8,
+     0.75
+    ]
+   ],
+   "area_m2": 3.8
+  },
+  {
+   "id": "hall",
+   "name": "Hall",
+   "x": 2.9,
+   "y": 8.9,
+   "w": 1.0,
+   "h": 3.5,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "usable": false,
+   "refs": "~0.9 m wide, parquet to laminate, electrical panel",
+   "open": [
+    "top"
+   ],
+   "area_m2": 3.5
+  },
+  {
+   "id": "halfbath",
+   "name": "Half bath",
+   "x": 3.9,
+   "y": 9.2,
+   "w": 1.0,
+   "h": 1.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "usable": false,
+   "refs": "toilet + vanity, half-height tile",
+   "doors": [
+    [
+     "left",
+     0.4,
+     0.7
+    ]
+   ],
+   "area_m2": 1.6
+  },
+  {
+   "id": "br_big",
+   "name": "Bedroom (big, bay)",
+   "x": 0,
+   "y": 8.9,
+   "w": 2.9,
+   "h": 4.2,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "'nice big one'; 3-window bay (~2.4 m) onto the side yard; mini-split; closet; door toward the kitchen",
+   "windows": [
+    [
+     "left",
+     0.9,
+     2.4
+    ]
+   ],
+   "doors": [
+    [
+     "top",
+     1.0,
+     0.8
+    ]
+   ],
+   "area_m2": 12.2
+  },
+  {
+   "id": "br_back",
+   "name": "Bedroom (small, yard)",
+   "x": 2.9,
+   "y": 12.4,
+   "w": 2.5,
+   "h": 3.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "barred door ~0.85 m to the private backyard + small window; closet; 'great baby room'",
+   "windows": [
+    [
+     "bottom",
+     0.3,
+     0.6
+    ]
+   ],
+   "doors": [
+    [
+     "top",
+     0.1,
+     0.8
+    ],
+    [
+     "bottom",
+     1.2,
+     0.85
+    ]
+   ],
+   "area_m2": 7.5
+  }
+ ],
+ "entrance": {
+  "room": "living",
+  "side": "top",
+  "at": 4.2
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 41.7,
+   "likely": 57.7,
+   "high": 76.4
+  },
+  "total_m2": {
+   "low": 48.5,
+   "likely": 66.7,
+   "high": 87.8
+  },
+  "gross_m2": {
+   "low": 52.4,
+   "likely": 72.0,
+   "high": 94.8
+  },
+  "usable_sqft": 622,
+  "gross_sqft": 775
+ }
+}

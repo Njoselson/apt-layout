@@ -1,0 +1,255 @@
+{
+ "name": "97 Brooklyn Ave 3C (IMG_2876)",
+ "status": "v2: topology from Nate's description + re-read of frames; bedroom 2 not filmed, sized by assumption",
+ "notes": "Front door into a big vestibule. Living room to the left of travel, big, with the galley kitchen carved out of its corner next to the hall. Hall goes straight ahead, then turns left; after the turn both bedrooms are on the right and the bathroom is straight ahead.",
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living",
+   "x": 0,
+   "y": 0,
+   "w": 4.0,
+   "h": 6.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "parquet with border; person ~1.75 m for scale; windows along the outer wall",
+   "windows": [
+    [
+     "left",
+     1.0,
+     0.85
+    ],
+    [
+     "left",
+     3.6,
+     0.85
+    ]
+   ],
+   "area_m2": 24.0
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 4.0,
+   "y": 0,
+   "w": 2.0,
+   "h": 3.6,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "refs": "galley carved out of the living room corner: side-by-side fridge 0.9, range 0.76, DW 0.6, cabinets 0.6 deep; counter opens to living; window at the far end",
+   "windows": [
+    [
+     "top",
+     0.6,
+     0.8
+    ]
+   ],
+   "area_m2": 7.2
+  },
+  {
+   "id": "vestibule",
+   "name": "Vestibule",
+   "x": 0,
+   "y": 6.0,
+   "w": 2.2,
+   "h": 2.4,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "usable": false,
+   "refs": "'pretty big' per Nate",
+   "open": [
+    "top"
+   ],
+   "area_m2": 5.3
+  },
+  {
+   "id": "hall1",
+   "name": "Hall",
+   "x": 2.2,
+   "y": 6.0,
+   "w": 4.8,
+   "h": 1.0,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "straight ahead from the entrance, past the side of the fridge",
+   "open": [
+    "left"
+   ],
+   "area_m2": 4.8
+  },
+  {
+   "id": "closets",
+   "name": "Closets",
+   "x": 2.2,
+   "y": 7.0,
+   "w": 3.8,
+   "h": 1.0,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "usable": false,
+   "refs": "white doors + shelved closet along the hall; 'lots of closets'",
+   "area_m2": 3.8
+  },
+  {
+   "id": "hall2",
+   "name": "Hall",
+   "x": 6.0,
+   "y": 2.2,
+   "w": 1.0,
+   "h": 4.8,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "second leg after turning left",
+   "open": [
+    "bottom"
+   ],
+   "area_m2": 4.8
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 6.0,
+   "y": 0,
+   "w": 1.6,
+   "h": 2.2,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "straight ahead at the end of the hall; long and narrow, tub 1.5 m across the far end under the window",
+   "windows": [
+    [
+     "top",
+     0.5,
+     0.6
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     0.1,
+     0.75
+    ]
+   ],
+   "area_m2": 3.5
+  },
+  {
+   "id": "br2",
+   "name": "Bedroom 2",
+   "x": 7.0,
+   "y": 2.2,
+   "w": 3.4,
+   "h": 3.2,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "refs": "not filmed; second door on the right",
+   "windows": [
+    [
+     "right",
+     1.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     0.1,
+     0.8
+    ]
+   ],
+   "area_m2": 10.9
+  },
+  {
+   "id": "br1",
+   "name": "Bedroom 1",
+   "x": 7.0,
+   "y": 5.4,
+   "w": 3.4,
+   "h": 3.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "first door on the right; paired double-hung windows (~0.8 m each) + a single window; radiators under",
+   "windows": [
+    [
+     "right",
+     0.9,
+     1.7
+    ],
+    [
+     "bottom",
+     1.3,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     0.3,
+     0.8
+    ]
+   ],
+   "area_m2": 12.2
+  },
+  {
+   "id": "living2",
+   "name": "Living (by kitchen)",
+   "x": 4.0,
+   "y": 3.6,
+   "w": 2.0,
+   "h": 2.4,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "part of the living room in front of the kitchen counter",
+   "open": [
+    "left",
+    "top"
+   ],
+   "area_m2": 4.8
+  }
+ ],
+ "entrance": {
+  "room": "vestibule",
+  "side": "left",
+  "at": 0.8
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 42.4,
+   "likely": 59.1,
+   "high": 79.5
+  },
+  "total_m2": {
+   "low": 59.3,
+   "likely": 81.3,
+   "high": 109.3
+  },
+  "gross_m2": {
+   "low": 64.1,
+   "likely": 87.8,
+   "high": 118.0
+  },
+  "usable_sqft": 636,
+  "gross_sqft": 945
+ }
+}

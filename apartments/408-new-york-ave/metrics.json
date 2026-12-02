@@ -1,0 +1,18 @@
+{
+ "name": "408 New York Ave",
+ "bedrooms": 3,
+ "bathrooms": 2,
+ "usable_m2": 81.9,
+ "usable_range_m2": [
+  59.9,
+  107.4
+ ],
+ "total_m2": 102.6,
+ "gross_m2": 110.9,
+ "usable_sqft": 882,
+ "gross_sqft": 1193,
+ "usable_pct": 80,
+ "living_kitchen_m2": 39.2,
+ "largest_bedroom_m2": 17.2,
+ "smallest_bedroom_m2": 8.4
+}

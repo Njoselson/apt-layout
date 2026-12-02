@@ -1,0 +1,18 @@
+{
+ "name": "1072 Bergen St (IMG_2876(1))",
+ "bedrooms": 3,
+ "bathrooms": 1,
+ "usable_m2": 46.6,
+ "usable_range_m2": [
+  33.7,
+  61.6
+ ],
+ "total_m2": 52.5,
+ "gross_m2": 56.7,
+ "usable_sqft": 502,
+ "gross_sqft": 610,
+ "usable_pct": 89,
+ "living_kitchen_m2": 19.8,
+ "largest_bedroom_m2": 11.4,
+ "smallest_bedroom_m2": 6.8
+}

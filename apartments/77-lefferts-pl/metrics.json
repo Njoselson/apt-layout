@@ -1,0 +1,18 @@
+{
+ "name": "77 Lefferts Place 3R (IMG_2866)",
+ "bedrooms": 3,
+ "bathrooms": 1,
+ "usable_m2": 83.7,
+ "usable_range_m2": [
+  59.4,
+  112.8
+ ],
+ "total_m2": 101.3,
+ "gross_m2": 109.4,
+ "usable_sqft": 901,
+ "gross_sqft": 1178,
+ "usable_pct": 83,
+ "living_kitchen_m2": 45.3,
+ "largest_bedroom_m2": 12.8,
+ "smallest_bedroom_m2": 12.8
+}

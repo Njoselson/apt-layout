@@ -1,0 +1,249 @@
+{
+ "name": "1244 Pacific St",
+ "status": "v3: kitchen/dining swapped and scaled up a little per Nate; two bedrooms not filmed",
+ "notes": "Front door at one end of a long hall that ends in the main room. Bathroom (and coat closet) on the left; three bedrooms on the right. Main room: kitchen at the hall end, living by the two windows; dining area through an arch to the side.",
+ "rooms": [
+  {
+   "id": "hall",
+   "name": "Hall",
+   "x": 2.9,
+   "y": 0,
+   "w": 1.0,
+   "h": 9.600000000000001,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "long narrow hall ~1.0 m wide, ~8-10 m; dresser at the entry, radiators",
+   "open": [
+    "bottom"
+   ],
+   "area_m2": 9.6
+  },
+  {
+   "id": "closet",
+   "name": "Coat closet",
+   "x": 3.9,
+   "y": 1.0,
+   "w": 0.8,
+   "h": 1.0,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "coat closet on the left",
+   "doors": [
+    [
+     "left",
+     0.1,
+     0.8
+    ]
+   ],
+   "area_m2": 0.8
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 3.9,
+   "y": 3.6,
+   "w": 1.6,
+   "h": 2.4,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "on the left (Nate); tub ~1.5 m across the back, pedestal sink, brown tile, no window",
+   "doors": [
+    [
+     "left",
+     0.4,
+     0.75
+    ]
+   ],
+   "area_m2": 3.8
+  },
+  {
+   "id": "br1",
+   "name": "Bedroom 1",
+   "x": 0,
+   "y": 0.0,
+   "w": 2.9,
+   "h": 3.2,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "refs": "closed door, not filmed; assumed like bedroom 3",
+   "windows": [
+    [
+     "left",
+     1.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     1.2,
+     0.8
+    ]
+   ],
+   "area_m2": 9.3
+  },
+  {
+   "id": "br2",
+   "name": "Bedroom 2",
+   "x": 0,
+   "y": 3.2,
+   "w": 2.9,
+   "h": 3.2,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "refs": "closed door, not filmed; assumed like bedroom 3",
+   "windows": [
+    [
+     "left",
+     1.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     1.2,
+     0.8
+    ]
+   ],
+   "area_m2": 9.3
+  },
+  {
+   "id": "br3",
+   "name": "Bedroom 3",
+   "x": 0,
+   "y": 6.4,
+   "w": 2.9,
+   "h": 3.2,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "single bed 1.0 x 2.0 m, one small window, built-in closet ~1.5-1.8 m; door 0.8 m",
+   "windows": [
+    [
+     "left",
+     1.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     1.2,
+     0.8
+    ]
+   ],
+   "area_m2": 9.3
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 0,
+   "y": 9.600000000000001,
+   "w": 4.0,
+   "h": 2.6,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "refs": "at the hall end of the main room (Nate: kitchen and dining swapped); range 0.76, fridge ~0.8, stacked W/D ~0.6, teal cabinets",
+   "doors": [
+    [
+     "top",
+     2.9499999999999997,
+     0.9
+    ]
+   ],
+   "area_m2": 10.4
+  },
+  {
+   "id": "living",
+   "name": "Living",
+   "x": 0,
+   "y": 12.200000000000001,
+   "w": 4.0,
+   "h": 3.4,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "'not so big' (Nate); L-sofa ~2.4 m, TV; 2 windows on the far wall",
+   "windows": [
+    [
+     "bottom",
+     0.6,
+     0.8
+    ],
+    [
+     "bottom",
+     2.6,
+     0.8
+    ]
+   ],
+   "area_m2": 13.6,
+   "doors": [],
+   "open": [
+    "top"
+   ]
+  },
+  {
+   "id": "dining",
+   "name": "Dining",
+   "x": 4.0,
+   "y": 9.600000000000001,
+   "w": 2.4,
+   "h": 3.2,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "refs": "through the arch (Nate: swapped with the kitchen); dining table with red chairs",
+   "doors": [
+    [
+     "left",
+     0.3,
+     1.4
+    ]
+   ],
+   "area_m2": 7.7
+  }
+ ],
+ "entrance": {
+  "room": "hall",
+  "side": "top",
+  "at": 0.05
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 43.1,
+   "likely": 59.5,
+   "high": 80.9
+  },
+  "total_m2": {
+   "low": 54.6,
+   "likely": 73.8,
+   "high": 98.1
+  },
+  "gross_m2": {
+   "low": 59.0,
+   "likely": 79.7,
+   "high": 106.0
+  },
+  "usable_sqft": 641,
+  "gross_sqft": 857
+ }
+}

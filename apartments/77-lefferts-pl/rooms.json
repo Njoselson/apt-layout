@@ -1,0 +1,259 @@
+{
+ "name": "77 Lefferts Place 3R (IMG_2866)",
+ "status": "v3: room order from Nate + re-read frames; sizes scaled up per Nate",
+ "notes": "Front door at the front end of one long straight hall. Living room behind you and to the right as you come in (across the front). Bedroom 1 directly to the right. Down the hall on the right: bathroom (first door), bedroom 2, bedroom 3; kitchen at the end of the hall; tiny office through the kitchen at the very end.",
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living / dining",
+   "x": 0,
+   "y": 0,
+   "w": 5.0,
+   "h": 5.5,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "behind and to the right of the front door (Nate): big; angled bay with 2 windows + a side window",
+   "windows": [
+    [
+     "top",
+     1.2,
+     2.4
+    ],
+    [
+     "left",
+     3.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     4.05,
+     0.9
+    ]
+   ],
+   "area_m2": 27.5
+  },
+  {
+   "id": "hall",
+   "name": "Hall",
+   "x": 4.0,
+   "y": 5.5,
+   "w": 1.0,
+   "h": 11.2,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "one long straight hall from the front door to the kitchen; ~1.0 m wide",
+   "open": [
+    "top",
+    "bottom"
+   ],
+   "area_m2": 11.2
+  },
+  {
+   "id": "br1",
+   "name": "Bedroom 1",
+   "x": 0,
+   "y": 5.5,
+   "w": 4.0,
+   "h": 3.2,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "directly to the right of the front door (Nate); window + reach-in closet",
+   "windows": [
+    [
+     "left",
+     0.9,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     0.9,
+     0.8
+    ]
+   ],
+   "area_m2": 12.8
+  },
+  {
+   "id": "closets",
+   "name": "Closets",
+   "x": 0,
+   "y": 8.7,
+   "w": 1.7999999999999998,
+   "h": 1.6,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "usable": false,
+   "refs": "closet space beside the bath (rod + shelves seen)",
+   "area_m2": 2.9
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 1.7999999999999998,
+   "y": 8.7,
+   "w": 2.2,
+   "h": 1.6,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "first door on the right down the hall (Nate); tub, subway tile, window",
+   "doors": [
+    [
+     "right",
+     0.4,
+     0.75
+    ]
+   ],
+   "area_m2": 3.5
+  },
+  {
+   "id": "br2",
+   "name": "Bedroom 2",
+   "x": 0,
+   "y": 10.299999999999999,
+   "w": 4.0,
+   "h": 3.2,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "one window + radiator in the corner; Nate: three similar rooms, bigger than first drawn",
+   "windows": [
+    [
+     "left",
+     0.9,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     0.9,
+     0.8
+    ]
+   ],
+   "area_m2": 12.8
+  },
+  {
+   "id": "br3",
+   "name": "Bedroom 3",
+   "x": 0,
+   "y": 13.5,
+   "w": 4.0,
+   "h": 3.2,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "refs": "not clearly filmed; Nate: three similar rooms, bigger than first drawn",
+   "windows": [
+    [
+     "left",
+     0.9,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     0.9,
+     0.8
+    ]
+   ],
+   "area_m2": 12.8
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 0,
+   "y": 16.7,
+   "w": 5.0,
+   "h": 2.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "galley: sink 0.75 + stove 0.76 + fridge ~0.8 + uppers along one wall (~3.0-3.6 m run); window at the far end",
+   "windows": [
+    [
+     "bottom",
+     3.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     0.4,
+     0.8
+    ],
+    [
+     "top",
+     4.05,
+     0.9
+    ]
+   ],
+   "open": [],
+   "area_m2": 13.0
+  },
+  {
+   "id": "office",
+   "name": "Office (tiny)",
+   "x": 0,
+   "y": 19.3,
+   "w": 2.4,
+   "h": 2.0,
+   "range": [
+    0.85,
+    1.2
+   ],
+   "refs": "little room all the way at the end, through the kitchen (Nate)",
+   "windows": [
+    [
+     "bottom",
+     0.6,
+     0.8
+    ]
+   ],
+   "area_m2": 4.8
+  }
+ ],
+ "entrance": {
+  "room": "hall",
+  "side": "right",
+  "at": 0.1
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 59.4,
+   "likely": 83.7,
+   "high": 112.8
+  },
+  "total_m2": {
+   "low": 73.2,
+   "likely": 101.3,
+   "high": 135.1
+  },
+  "gross_m2": {
+   "low": 79.0,
+   "likely": 109.4,
+   "high": 145.9
+  },
+  "usable_sqft": 901,
+  "gross_sqft": 1178
+ }
+}

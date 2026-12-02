@@ -1,0 +1,18 @@
+{
+ "name": "732 St Marks Ave, unit 14",
+ "bedrooms": 3,
+ "bathrooms": 1,
+ "usable_m2": 54.7,
+ "usable_range_m2": [
+  40.2,
+  71.4
+ ],
+ "total_m2": 64.5,
+ "gross_m2": 69.7,
+ "usable_sqft": 589,
+ "gross_sqft": 750,
+ "usable_pct": 85,
+ "living_kitchen_m2": 25.4,
+ "largest_bedroom_m2": 9.9,
+ "smallest_bedroom_m2": 9.5
+}

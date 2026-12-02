@@ -1,0 +1,304 @@
+{
+ "name": "1184 Nostrand Ave, 3rd floor (IMG_2841)",
+ "status": "topology from doorway trace + Nate's answers; sizes from reference objects",
+ "notes": "Street facade along the top. One hallway along the back; every room is on its left (facade) side. Kitchen is left of living when facing the paired windows; BR1 opens off living; far-end landing has doors to BR2, master, BR4 in that order.",
+ "rooms": [
+  {
+   "id": "kitchen",
+   "name": "Kitchen / dining",
+   "x": 0,
+   "y": 0,
+   "w": 3.3,
+   "h": 4.2,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "cabinet run: French-door fridge 0.9 + base 0.6 + sink 0.8 + stove 0.76 + 0.3 = ~3.4m; counters 0.6 deep",
+   "windows": [
+    [
+     "top",
+     1.6,
+     0.85
+    ]
+   ],
+   "area_m2": 13.9
+  },
+  {
+   "id": "living",
+   "name": "Living",
+   "x": 3.3,
+   "y": 0,
+   "w": 4.0,
+   "h": 3.8,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "pair of double-hung windows (~0.85m each + 0.3m mullion) fill ~45% of the facade wall",
+   "windows": [
+    [
+     "top",
+     1.0,
+     2.0
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     2.6,
+     0.8
+    ],
+    [
+     "bottom",
+     0.6,
+     0.9
+    ]
+   ],
+   "open": [
+    "left"
+   ],
+   "area_m2": 15.2
+  },
+  {
+   "id": "foyer",
+   "name": "Foyer",
+   "x": 3.3,
+   "y": 3.8,
+   "w": 4.0,
+   "h": 1.2,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "breaker panel wall; doorway up into living",
+   "open": [
+    "bottom"
+   ],
+   "usable": false,
+   "area_m2": 4.8
+  },
+  {
+   "id": "br1",
+   "name": "Bedroom 1 (no closet)",
+   "x": 7.3,
+   "y": 0,
+   "w": 2.8,
+   "h": 3.4,
+   "range": [
+    0.85,
+    1.2
+   ],
+   "refs": "single window + radiator; door frame 0.8m; door from living",
+   "windows": [
+    [
+     "top",
+     1.0,
+     0.85
+    ]
+   ],
+   "area_m2": 9.5
+  },
+  {
+   "id": "wd",
+   "name": "W/D",
+   "x": 7.3,
+   "y": 4.2,
+   "w": 0.8,
+   "h": 0.8,
+   "range": [
+    0.95,
+    1.05
+   ],
+   "refs": "stacked Samsung washer/dryer ~0.7m wide",
+   "open": [
+    "bottom"
+   ],
+   "usable": false,
+   "area_m2": 0.6
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 8.1,
+   "y": 3.4,
+   "w": 2.4,
+   "h": 1.6,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "standard 1.5m tub across the end wall; no window",
+   "doors": [
+    [
+     "bottom",
+     0.3,
+     0.75
+    ]
+   ],
+   "usable": false,
+   "area_m2": 3.8
+  },
+  {
+   "id": "br2",
+   "name": "Bedroom 2 (big)",
+   "x": 10.1,
+   "y": 0,
+   "w": 3.3,
+   "h": 3.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "mirrored sliding closet ~1.5m; window + radiator",
+   "windows": [
+    [
+     "top",
+     1.2,
+     0.85
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     2.7,
+     0.8
+    ]
+   ],
+   "area_m2": 11.9
+  },
+  {
+   "id": "hall",
+   "name": "Hallway",
+   "x": 3.3,
+   "y": 5.0,
+   "w": 10.1,
+   "h": 0.95,
+   "range": [
+    0.85,
+    1.1
+   ],
+   "refs": "width ~ one door + trim; W/D and bath on the left near the entrance, then blank left wall to the end",
+   "usable": false,
+   "area_m2": 9.6
+  },
+  {
+   "id": "landing",
+   "name": "Landing",
+   "x": 13.4,
+   "y": 3.6,
+   "w": 1.4,
+   "h": 2.35,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "end of hallway; three doors",
+   "open": [
+    "left"
+   ],
+   "usable": false,
+   "area_m2": 3.3
+  },
+  {
+   "id": "master",
+   "name": "Master (corner)",
+   "x": 13.4,
+   "y": 0,
+   "w": 3.4,
+   "h": 3.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "windows on facade and end wall, radiator under each; mirrored closet",
+   "windows": [
+    [
+     "top",
+     1.4,
+     0.85
+    ],
+    [
+     "right",
+     1.2,
+     0.85
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     0.1,
+     0.8
+    ]
+   ],
+   "area_m2": 12.2
+  },
+  {
+   "id": "br4",
+   "name": "Bedroom 4 (small)",
+   "x": 14.8,
+   "y": 3.6,
+   "w": 2.0,
+   "h": 2.35,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "'too small for most beds': under ~2.1m on the short side; window + radiator; closet",
+   "windows": [
+    [
+     "right",
+     0.6,
+     0.85
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     0.6,
+     0.8
+    ]
+   ],
+   "area_m2": 4.7
+  },
+  {
+   "id": "closets",
+   "name": "Closets / chase",
+   "x": 10.5,
+   "y": 3.6,
+   "w": 2.9,
+   "h": 1.4,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "refs": "unexplained space behind BR2: its closet + walls; probably not all usable",
+   "usable": false,
+   "area_m2": 4.1
+  }
+ ],
+ "entrance": {
+  "room": "hall",
+  "side": "left",
+  "at": 0.03
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 49.9,
+   "likely": 67.4,
+   "high": 88.7
+  },
+  "total_m2": {
+   "low": 69.4,
+   "likely": 93.6,
+   "high": 121.7
+  },
+  "gross_m2": {
+   "low": 74.9,
+   "likely": 101.1,
+   "high": 131.4
+  },
+  "usable_sqft": 725,
+  "gross_sqft": 1088
+ }
+}

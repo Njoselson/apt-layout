@@ -1,0 +1,307 @@
+{
+ "name": "439 E 21st St, ground floor (IMG_2820)",
+ "status": "topology from Nate's answers + Sonnet frame trace; sizes from reference objects, low confidence (49 s video, blurry doorways)",
+ "notes": "Street facade at top, backyard at bottom. Kitchen in the front-left corner with dining behind it; office is the front half by the 3-pane window, living the back half (glazed door between). Entrance into the hall. Walking toward the back: bedroom 1 on the left, bathroom on the right, walk-in closet then master (with ensuite) on the left, back bedroom (outdoor space) on the right.",
+ "rooms": [
+  {
+   "id": "office",
+   "name": "Office",
+   "x": 2.6,
+   "y": 0,
+   "w": 4.4,
+   "h": 2.5,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "front half of the front room, by the 3-pane window with awning (~2 m); glazed door to living (Nate)",
+   "windows": [
+    [
+     "top",
+     1.2,
+     2.0
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     1.8,
+     0.8
+    ]
+   ],
+   "area_m2": 11.0
+  },
+  {
+   "id": "living",
+   "name": "Living",
+   "x": 2.6,
+   "y": 2.5,
+   "w": 4.4,
+   "h": 2.5,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "refs": "back half of the front room, behind the office's glazed door; open to dining",
+   "windows": [],
+   "area_m2": 11.0,
+   "doors": []
+  },
+  {
+   "id": "hall",
+   "name": "Hall",
+   "x": 2.6,
+   "y": 5.0,
+   "w": 1.0,
+   "h": 6.8,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "door 0.8 m + trim; looking back from the end shows the kitchen cabinets",
+   "open": [
+    "top"
+   ],
+   "area_m2": 6.8
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 0.8,
+   "y": 8.3,
+   "w": 1.8,
+   "h": 2.5,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "usable": false,
+   "refs": "subway tile, vanity, toilet; no tub seen",
+   "doors": [
+    [
+     "right",
+     0.8,
+     0.75
+    ]
+   ],
+   "area_m2": 4.5
+  },
+  {
+   "id": "closet2",
+   "name": "Walk-in closet",
+   "x": 3.6,
+   "y": 8.3,
+   "w": 2.0,
+   "h": 2.5,
+   "range": [
+    0.85,
+    1.2
+   ],
+   "refs": "was read as a small dark bedroom; Nate: it's a closet",
+   "windows": [],
+   "doors": [
+    [
+     "left",
+     0.8,
+     0.8
+    ]
+   ],
+   "area_m2": 5.0,
+   "usable": false
+  },
+  {
+   "id": "ensuite",
+   "name": "Ensuite",
+   "x": 5.6,
+   "y": 8.3,
+   "w": 1.4,
+   "h": 2.5,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "usable": false,
+   "refs": "toilet + white vanity, dim",
+   "doors": [
+    [
+     "bottom",
+     0.3,
+     0.7
+    ]
+   ],
+   "area_m2": 3.5
+  },
+  {
+   "id": "master",
+   "name": "Master",
+   "x": 3.6,
+   "y": 10.8,
+   "w": 3.4,
+   "h": 3.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "2-pane window onto the fenced yard, radiator panel; 'big' per narration",
+   "windows": [
+    [
+     "bottom",
+     1.3,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     0.3,
+     0.8
+    ]
+   ],
+   "area_m2": 12.2
+  },
+  {
+   "id": "br_back",
+   "name": "Bedroom (back, outdoor space)",
+   "x": 0,
+   "y": 10.8,
+   "w": 2.6,
+   "h": 3.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "window + exterior door (chain latch) to a small outdoor space over the yard; baseboard heater",
+   "windows": [
+    [
+     "bottom",
+     1.4,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     0.3,
+     0.8
+    ],
+    [
+     "bottom",
+     0.3,
+     0.8
+    ]
+   ],
+   "area_m2": 9.4
+  },
+  {
+   "id": "closet",
+   "name": "Closets",
+   "x": 2.6,
+   "y": 11.8,
+   "w": 1.0,
+   "h": 2.6,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "usable": false,
+   "refs": "space past the end of the hall, unaccounted for in the video",
+   "area_m2": 2.6
+  },
+  {
+   "id": "dining",
+   "name": "Dining",
+   "x": 0,
+   "y": 2.8,
+   "w": 2.6,
+   "h": 2.2,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "part of the 'huge living/dining area'",
+   "open": [
+    "right",
+    "top"
+   ],
+   "area_m2": 5.7
+  },
+  {
+   "id": "br1",
+   "name": "Bedroom 1",
+   "x": 3.6,
+   "y": 5.0,
+   "w": 3.4,
+   "h": 3.3,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "first door on the left of the hall (Nate)",
+   "windows": [
+    [
+     "right",
+     1.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     0.3,
+     0.8
+    ]
+   ],
+   "area_m2": 11.2
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 0,
+   "y": 0,
+   "w": 2.6,
+   "h": 2.8,
+   "range": [
+    0.85,
+    1.1
+   ],
+   "refs": "fridge ~0.75 m, base cabinets 0.6 deep in an L/U; window over sink (Nate: kitchen is at the front corner)",
+   "windows": [
+    [
+     "top",
+     0.9,
+     0.8
+    ]
+   ],
+   "doors": [],
+   "area_m2": 7.3,
+   "open": [
+    "bottom"
+   ]
+  }
+ ],
+ "entrance": {
+  "room": "hall",
+  "side": "left",
+  "at": 0.3
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 48.1,
+   "likely": 67.8,
+   "high": 90.2
+  },
+  "total_m2": {
+   "low": 64.7,
+   "likely": 90.2,
+   "high": 120.7
+  },
+  "gross_m2": {
+   "low": 69.8,
+   "likely": 97.4,
+   "high": 130.3
+  },
+  "usable_sqft": 730,
+  "gross_sqft": 1049
+ }
+}

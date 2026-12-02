@@ -1,0 +1,246 @@
+{
+ "name": "1785 Bedford Ave (IMG_2867)",
+ "status": "v3: zig-zag hall, bath across from the entry, kitchen beyond the dining (Nate); sizes from reference objects",
+ "notes": "Front door mid-apartment facing toward the kitchen. Across the hall from the door, on the right in the corner: the bathroom. One hall leg goes right and back: bedroom 1 on the far side, bay living room at the end. Straight ahead: bedroom 2 on the right, then the arch into the dining area, with the kitchen extending beyond it.",
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living (bay)",
+   "x": 0,
+   "y": 0,
+   "w": 5.4,
+   "h": 3.8,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "canted 3-window bay (~0.8 m each, ~2.4 m across); closet; recessed lights; at the end of the front hall leg",
+   "windows": [
+    [
+     "top",
+     1.4,
+     2.6
+    ]
+   ],
+   "doors": [
+    [
+     "bottom",
+     3.45,
+     0.9
+    ]
+   ],
+   "area_m2": 20.5
+  },
+  {
+   "id": "hallB",
+   "name": "Hall",
+   "x": 3.4,
+   "y": 3.8,
+   "w": 1.0,
+   "h": 3.2,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "leg back toward the living room",
+   "open": [
+    "top",
+    "bottom"
+   ],
+   "area_m2": 3.2
+  },
+  {
+   "id": "br1",
+   "name": "Bedroom 1",
+   "x": 0,
+   "y": 3.8,
+   "w": 3.4,
+   "h": 3.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "window onto a brick wall (window AC), closet",
+   "windows": [
+    [
+     "left",
+     1.1,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     1.9,
+     0.8
+    ]
+   ],
+   "area_m2": 10.2
+  },
+  {
+   "id": "junction",
+   "name": "Entry",
+   "x": 3.4,
+   "y": 7.0,
+   "w": 2.0,
+   "h": 1.0,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "zig-zag where the two hall legs meet; front door on its far side",
+   "open": [],
+   "area_m2": 2.0,
+   "doors": [
+    [
+     "top",
+     0.05,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 2.6,
+   "y": 8.0,
+   "w": 1.8,
+   "h": 2.2,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "across the hall from the entry, in the corner (Nate); jetted tub ~1.5-1.7 m, small high window",
+   "doors": [
+    [
+     "top",
+     0.9,
+     0.75
+    ]
+   ],
+   "area_m2": 4.0
+  },
+  {
+   "id": "hallA",
+   "name": "Hall",
+   "x": 4.4,
+   "y": 8.0,
+   "w": 1.0,
+   "h": 5.4,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "leg straight ahead toward the arch",
+   "open": [
+    "top",
+    "bottom"
+   ],
+   "area_m2": 5.4
+  },
+  {
+   "id": "br2",
+   "name": "Bedroom 2",
+   "x": 1.4,
+   "y": 10.2,
+   "w": 3.0,
+   "h": 3.2,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "window, tall radiator cover, wall mini-split",
+   "windows": [
+    [
+     "left",
+     1.2,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     0.3,
+     0.8
+    ]
+   ],
+   "area_m2": 9.6
+  },
+  {
+   "id": "dining",
+   "name": "Dining (by the arch)",
+   "x": 2.4,
+   "y": 13.4,
+   "w": 3.0,
+   "h": 3.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "open space through the arch, window; 'kinda a dining room' (Nate)",
+   "windows": [
+    [
+     "left",
+     1.1,
+     0.8
+    ]
+   ],
+   "open": [
+    "top"
+   ],
+   "area_m2": 9.0
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 2.4,
+   "y": 16.4,
+   "w": 3.0,
+   "h": 2.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "extends beyond the dining area (Nate); grey shaker cabinets 0.6 deep, black range ~0.76, fridge ~0.75, peninsula; window by the fridge onto greenery",
+   "windows": [
+    [
+     "bottom",
+     1.1,
+     0.8
+    ]
+   ],
+   "open": [
+    "top"
+   ],
+   "area_m2": 7.8
+  }
+ ],
+ "entrance": {
+  "room": "junction",
+  "side": "top",
+  "at": 1.05
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 41.3,
+   "likely": 57.1,
+   "high": 75.5
+  },
+  "total_m2": {
+   "low": 53.1,
+   "likely": 71.7,
+   "high": 93.2
+  },
+  "gross_m2": {
+   "low": 57.3,
+   "likely": 77.4,
+   "high": 100.6
+  },
+  "usable_sqft": 615,
+  "gross_sqft": 833
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "name": "305 Ocean Ave (IMG_2880)",
+ "status": "v7: bedrooms longer and skinnier (B 3.0, C 2.2, E 2.6 wide), street wall ~17 degrees (Nate)",
+ "notes": "Enter facing the street-side bedrooms. Tree side (right): living, galley kitchen, bath and E's 2 windows. Street wall runs at ~14 degrees, so the bedrooms get deeper from E (first) to B (last). Bath shares a wall with the kitchen.",
+ "rooms": [
+  {
+   "id": "br_b",
+   "name": "Bedroom B",
+   "poly": [
+    [
+     1.2,
+     0.0
+    ],
+    [
+     4.2,
+     0.9
+    ],
+    [
+     4.2,
+     5.1
+    ],
+    [
+     1.2,
+     5.1
+    ]
+   ],
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "last bedroom, longest (Nate); street window, radiator, pipe; through the closet nook",
+   "windows": [
+    [
+     0,
+     1.0,
+     1.0
+    ]
+   ],
+   "area_m2": 13.9
+  },
+  {
+   "id": "br_c",
+   "name": "Bedroom C",
+   "poly": [
+    [
+     4.2,
+     0.9
+    ],
+    [
+     6.4,
+     1.56
+    ],
+    [
+     6.4,
+     5.1
+    ],
+    [
+     4.2,
+     5.1
+    ]
+   ],
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "middle bedroom, skinny (Nate); 1 street window, radiator, track lights",
+   "windows": [
+    [
+     0,
+     0.7,
+     0.8
+    ]
+   ],
+   "area_m2": 8.5
+  },
+  {
+   "id": "br_e",
+   "name": "Bedroom E",
+   "poly": [
+    [
+     6.4,
+     1.56
+    ],
+    [
+     9,
+     2.34
+    ],
+    [
+     9,
+     5.1
+    ],
+    [
+     6.4,
+     5.1
+    ]
+   ],
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "first bedroom, shortest; 1 street window + 2 tree-side windows; door next to the bath",
+   "windows": [
+    [
+     0,
+     0.9,
+     0.8
+    ],
+    [
+     1,
+     0.3,
+     0.8
+    ],
+    [
+     1,
+     1.6,
+     0.8
+    ]
+   ],
+   "area_m2": 8.2
+  },
+  {
+   "id": "central",
+   "name": "Kitchen / island",
+   "poly": [
+    [
+     2.4,
+     5.1
+    ],
+    [
+     7.2,
+     5.1
+    ],
+    [
+     7.2,
+     6.9
+    ],
+    [
+     5.0,
+     6.9
+    ],
+    [
+     5.0,
+     9.0
+    ],
+    [
+     2.4,
+     9.0
+    ]
+   ],
+   "label_at": [
+    3.7,
+    7.2
+   ],
+   "range": [
+    0.85,
+    1.1
+   ],
+   "refs": "granite island + L counter with sink; bedroom doors on the street-side wall, bath on the tree side, closet opposite",
+   "doors": [
+    [
+     0,
+     2.1,
+     0.75
+    ],
+    [
+     0,
+     4.1,
+     0.7
+    ]
+   ],
+   "area_m2": 14.1
+  },
+  {
+   "id": "closethall",
+   "name": "Closet nook",
+   "x": 1.2,
+   "y": 5.1,
+   "w": 1.2,
+   "h": 1.2,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "white sliding closet on the way to Bedroom B",
+   "doors": [
+    [
+     "top",
+     0.2,
+     0.8
+    ]
+   ],
+   "open": [
+    "right"
+   ],
+   "area_m2": 1.4
+  },
+  {
+   "id": "closet1",
+   "name": "Closet",
+   "x": 1.6,
+   "y": 6.8,
+   "w": 0.8,
+   "h": 1.4,
+   "range": [
+    0.8,
+    1.2
+   ],
+   "usable": false,
+   "refs": "kitchen-area closet opposite the bath",
+   "doors": [
+    [
+     "right",
+     0.3,
+     0.8
+    ]
+   ],
+   "area_m2": 1.1
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 7.2,
+   "y": 5.1,
+   "w": 1.8,
+   "h": 1.8,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "black floor tile, tub 1.5 m; window on the tree side; shares a wall with the kitchen (Nate)",
+   "windows": [
+    [
+     "right",
+     0.6,
+     0.6
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     0.5,
+     0.7
+    ]
+   ],
+   "area_m2": 3.2
+  },
+  {
+   "id": "kitchen",
+   "name": "Galley kitchen",
+   "x": 5.0,
+   "y": 6.9,
+   "w": 4.0,
+   "h": 2.1,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "range + microwave, side-by-side fridge, window at the end (tree side)",
+   "windows": [
+    [
+     "right",
+     0.75,
+     0.8
+    ]
+   ],
+   "open": [
+    "left"
+   ],
+   "area_m2": 8.4
+  },
+  {
+   "id": "living",
+   "name": "Living",
+   "x": 3.5,
+   "y": 9.0,
+   "w": 5.5,
+   "h": 4.0,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "refs": "opens off the end of the hall; ~5.5 wide x 4 deep (Nate); 2 tree-side windows + radiator",
+   "windows": [
+    [
+     "right",
+     0.6,
+     0.9
+    ],
+    [
+     "right",
+     2.5,
+     0.9
+    ]
+   ],
+   "area_m2": 22.0,
+   "doors": [
+    [
+     "top",
+     0.1,
+     1.2
+    ]
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Hall",
+   "x": 3.5,
+   "y": 13.0,
+   "w": 1.2,
+   "h": 2.0,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "short entry hall, opens onto the living room at its end",
+   "open": [
+    "top"
+   ],
+   "area_m2": 2.4
+  }
+ ],
+ "entrance": {
+  "room": "hall",
+  "side": "bottom",
+  "at": 0.15
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 59.6,
+   "likely": 75.2,
+   "high": 90.9
+  },
+  "total_m2": {
+   "low": 66.1,
+   "likely": 83.4,
+   "high": 101.1
+  },
+  "gross_m2": {
+   "low": 71.4,
+   "likely": 90.0,
+   "high": 109.2
+  },
+  "usable_sqft": 809,
+  "gross_sqft": 969
+ }
+}

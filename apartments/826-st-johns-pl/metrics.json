@@ -1,0 +1,18 @@
+{
+ "name": "826 St Johns Place 4B (duplex)",
+ "bedrooms": 3,
+ "bathrooms": 2,
+ "usable_m2": 68.4,
+ "usable_range_m2": [
+  52.1,
+  90.5
+ ],
+ "total_m2": 92.0,
+ "gross_m2": 99.4,
+ "usable_sqft": 736,
+ "gross_sqft": 1070,
+ "usable_pct": 74,
+ "living_kitchen_m2": 30.8,
+ "largest_bedroom_m2": 12.9,
+ "smallest_bedroom_m2": 12.2
+}

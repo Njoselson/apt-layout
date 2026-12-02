@@ -1,0 +1,18 @@
+{
+ "name": "439 E 21st St, ground floor (IMG_2820)",
+ "bedrooms": 3,
+ "bathrooms": 2,
+ "usable_m2": 67.8,
+ "usable_range_m2": [
+  48.1,
+  90.2
+ ],
+ "total_m2": 90.2,
+ "gross_m2": 97.4,
+ "usable_sqft": 730,
+ "gross_sqft": 1049,
+ "usable_pct": 75,
+ "living_kitchen_m2": 35.0,
+ "largest_bedroom_m2": 12.2,
+ "smallest_bedroom_m2": 9.4
+}

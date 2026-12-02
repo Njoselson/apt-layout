@@ -1,0 +1,181 @@
+{
+ "name": "1072 Bergen St (IMG_2876(1))",
+ "status": "topology from Nate's description + Sonnet frame trace; sizes from reference objects",
+ "notes": "Linear. Front door at the kitchen end. Walking back: dark bedroom on the left, bathroom (+ furnace closet) on the left in the middle, a not-too-big living/dining area in the middle, bedrooms at the back on both sides behind frosted-glass doors.",
+ "rooms": [
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 0,
+   "y": 2.6,
+   "w": 2.6,
+   "h": 3.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "L-kitchen ~2.4 x 2.0 run: range 0.76, fridge ~0.75, cabinets 0.6 deep; no window seen",
+   "area_m2": 7.8
+  },
+  {
+   "id": "living",
+   "name": "Living / dining",
+   "x": 2.6,
+   "y": 2.6,
+   "w": 4.0,
+   "h": 3.0,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "'not too big' (Nate); ~6 doors' worth along the long wall",
+   "open": [
+    "left"
+   ],
+   "area_m2": 12.0
+  },
+  {
+   "id": "br_dark",
+   "name": "Bedroom (dark, small)",
+   "x": 0.6,
+   "y": 0,
+   "w": 2.6,
+   "h": 2.6,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "no window seen; white wardrobe ~0.9 m, brick strip; 'kinda small'",
+   "doors": [
+    [
+     "bottom",
+     1.6,
+     0.8
+    ]
+   ],
+   "area_m2": 6.8
+  },
+  {
+   "id": "bath",
+   "name": "Bath",
+   "x": 3.2,
+   "y": 0,
+   "w": 1.8,
+   "h": 2.6,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "tub/shower 1.5 m across the short wall, hex tile, no window",
+   "doors": [
+    [
+     "bottom",
+     0.5,
+     0.75
+    ]
+   ],
+   "area_m2": 4.7
+  },
+  {
+   "id": "furnace",
+   "name": "Furnace",
+   "x": 5.0,
+   "y": 1.4,
+   "w": 1.0,
+   "h": 1.2,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "Goodman air handler closet next to the bath",
+   "area_m2": 1.2
+  },
+  {
+   "id": "br_main",
+   "name": "Main bedroom",
+   "x": 6.6,
+   "y": 0,
+   "w": 3.0,
+   "h": 3.8,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "windows on two walls (~0.9 m double-hung), closet with rod ~1.5 m; frosted-glass door",
+   "windows": [
+    [
+     "top",
+     1.0,
+     0.9
+    ],
+    [
+     "right",
+     1.2,
+     0.9
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     2.8,
+     0.8
+    ]
+   ],
+   "area_m2": 11.4
+  },
+  {
+   "id": "br2",
+   "name": "Second bedroom",
+   "x": 6.6,
+   "y": 3.8,
+   "w": 2.7,
+   "h": 3.2,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "one window ~0.9 m; frosted-glass door",
+   "windows": [
+    [
+     "right",
+     1.2,
+     0.9
+    ]
+   ],
+   "doors": [
+    [
+     "left",
+     0.6,
+     0.8
+    ]
+   ],
+   "area_m2": 8.6
+  }
+ ],
+ "entrance": {
+  "room": "kitchen",
+  "side": "left",
+  "at": 1.4
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 33.7,
+   "likely": 46.6,
+   "high": 61.6
+  },
+  "total_m2": {
+   "low": 38.4,
+   "likely": 52.5,
+   "high": 68.7
+  },
+  "gross_m2": {
+   "low": 41.5,
+   "likely": 56.7,
+   "high": 74.2
+  },
+  "usable_sqft": 502,
+  "gross_sqft": 610
+ }
+}

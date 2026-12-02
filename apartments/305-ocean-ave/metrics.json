@@ -1,0 +1,18 @@
+{
+ "name": "305 Ocean Ave (IMG_2880)",
+ "bedrooms": 3,
+ "bathrooms": 1,
+ "usable_m2": 75.2,
+ "usable_range_m2": [
+  59.6,
+  90.9
+ ],
+ "total_m2": 83.4,
+ "gross_m2": 90.0,
+ "usable_sqft": 809,
+ "gross_sqft": 969,
+ "usable_pct": 90,
+ "living_kitchen_m2": 44.5,
+ "largest_bedroom_m2": 13.9,
+ "smallest_bedroom_m2": 8.2
+}

@@ -1,0 +1,18 @@
+{
+ "name": "1244 Pacific St",
+ "bedrooms": 3,
+ "bathrooms": 1,
+ "usable_m2": 59.5,
+ "usable_range_m2": [
+  43.1,
+  80.9
+ ],
+ "total_m2": 73.8,
+ "gross_m2": 79.7,
+ "usable_sqft": 641,
+ "gross_sqft": 857,
+ "usable_pct": 81,
+ "living_kitchen_m2": 31.7,
+ "largest_bedroom_m2": 9.3,
+ "smallest_bedroom_m2": 9.3
+}

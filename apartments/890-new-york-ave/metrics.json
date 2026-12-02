@@ -1,0 +1,18 @@
+{
+ "name": "890 New York Ave, garden level",
+ "bedrooms": 2,
+ "bathrooms": 1.5,
+ "usable_m2": 57.7,
+ "usable_range_m2": [
+  41.7,
+  76.4
+ ],
+ "total_m2": 66.7,
+ "gross_m2": 72.0,
+ "usable_sqft": 622,
+ "gross_sqft": 775,
+ "usable_pct": 87,
+ "living_kitchen_m2": 38.1,
+ "largest_bedroom_m2": 12.2,
+ "smallest_bedroom_m2": 7.5
+}

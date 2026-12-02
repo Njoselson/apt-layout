@@ -1,0 +1,285 @@
+{
+ "name": "826 St Johns Place 4B (duplex)",
+ "status": "topology from the YouTube video + Nate's answers; lower strip ~3.5 m wide per Nate; upper floor partly unseen",
+ "notes": "Duplex, drawn side by side (lower left, upper right). Lower: front door on the left side of the kitchen; stairs (switchback box), bathroom and bedroom 1 on the right of the ~3.5 m strip, bath sharing a wall with bedroom 1; living at the far end. Upper: off the stairs, bathroom straight ahead, bedrooms 3 and 2 on the right, both with glass doors to the shared roof terrace (not counted).",
+ "labels": [
+  [
+   0,
+   -0.15,
+   "Lower floor"
+  ],
+  [
+   8.5,
+   -0.15,
+   "Upper floor"
+  ]
+ ],
+ "rooms": [
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "x": 3.2,
+   "y": 0,
+   "w": 3.5,
+   "h": 4.2,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "refs": "~3.5 m wide (Nate); counter, range + oven, fridge along one wall; island",
+   "area_m2": 14.7,
+   "windows": [],
+   "doors": []
+  },
+  {
+   "id": "living",
+   "name": "Living",
+   "x": 3.2,
+   "y": 4.2,
+   "w": 3.5,
+   "h": 4.6,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "refs": "far end of the strip; one window; sofa, table, shelving",
+   "windows": [
+    [
+     "bottom",
+     1.3,
+     0.9
+    ]
+   ],
+   "open": [
+    "top"
+   ],
+   "area_m2": 16.1,
+   "doors": []
+  },
+  {
+   "id": "stairs",
+   "name": "Stairs",
+   "x": 1.0,
+   "y": 0.6,
+   "w": 2.2,
+   "h": 2.4,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "switchback: a box with two flights going forward and back with a turn (Nate)",
+   "open": [
+    "right"
+   ],
+   "area_m2": 5.3,
+   "windows": [],
+   "doors": []
+  },
+  {
+   "id": "bath1",
+   "name": "Bath",
+   "x": 0.8,
+   "y": 3.0,
+   "w": 2.4,
+   "h": 2.0,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "shares a wall with bedroom 1 (Nate); vanity, toilet, tub with glass screen (~1.5 m)",
+   "doors": [
+    [
+     "right",
+     0.6,
+     0.75
+    ]
+   ],
+   "area_m2": 4.8,
+   "windows": []
+  },
+  {
+   "id": "br1",
+   "name": "Bedroom 1",
+   "x": 0.0,
+   "y": 5.0,
+   "w": 3.2,
+   "h": 3.8,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "queen bed (1.5 m) fills most of the width; window, closet, wall AC; door off the living area",
+   "windows": [
+    [
+     "left",
+     1.4,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "right",
+     0.4,
+     0.8
+    ]
+   ],
+   "area_m2": 12.2
+  },
+  {
+   "id": "stairs_up",
+   "name": "Stairs",
+   "x": 9.5,
+   "y": 0.6,
+   "w": 2.2,
+   "h": 2.4,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "same switchback box, arriving upstairs",
+   "open": [
+    "bottom"
+   ],
+   "area_m2": 5.3,
+   "windows": [],
+   "doors": []
+  },
+  {
+   "id": "bath2",
+   "name": "Bath (shower)",
+   "x": 13.4,
+   "y": 1.6,
+   "w": 1.8,
+   "h": 2.4,
+   "range": [
+    0.9,
+    1.15
+   ],
+   "usable": false,
+   "refs": "straight ahead at the top of the stairs (Nate); quarter-circle shower ~0.9 m, toilet, vanity",
+   "doors": [
+    [
+     "left",
+     1.5,
+     0.75
+    ]
+   ],
+   "area_m2": 4.3,
+   "windows": []
+  },
+  {
+   "id": "hall_up",
+   "name": "Hall",
+   "x": 9.5,
+   "y": 3.0,
+   "w": 3.9,
+   "h": 1.0,
+   "range": [
+    0.9,
+    1.1
+   ],
+   "usable": false,
+   "refs": "short upper hall from the stairs",
+   "area_m2": 3.9,
+   "windows": [],
+   "doors": [],
+   "open": [
+    "left",
+    "top"
+   ]
+  },
+  {
+   "id": "br2",
+   "name": "Bedroom 2",
+   "x": 11.8,
+   "y": 4.0,
+   "w": 3.4,
+   "h": 3.8,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "full/queen bed + dresser; window + glass door to the roof terrace (Nate: both bedrooms share it)",
+   "windows": [
+    [
+     "right",
+     1.4,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "top",
+     0.4,
+     0.8
+    ],
+    [
+     "bottom",
+     1.4,
+     0.9
+    ]
+   ],
+   "area_m2": 12.9
+  },
+  {
+   "id": "br3",
+   "name": "Bedroom 3",
+   "x": 8.5,
+   "y": 4.0,
+   "w": 3.3,
+   "h": 3.8,
+   "range": [
+    0.85,
+    1.15
+   ],
+   "refs": "queen bed + 1.5 m wardrobe + desk; window + glass door to the roof terrace",
+   "windows": [
+    [
+     "left",
+     1.4,
+     0.8
+    ]
+   ],
+   "doors": [
+    [
+     "top",
+     1.5,
+     0.8
+    ],
+    [
+     "bottom",
+     1.2,
+     0.9
+    ]
+   ],
+   "area_m2": 12.5
+  }
+ ],
+ "entrance": {
+  "room": "kitchen",
+  "side": "right",
+  "at": 0.8
+ },
+ "totals": {
+  "usable_m2": {
+   "low": 52.1,
+   "likely": 68.4,
+   "high": 90.5
+  },
+  "total_m2": {
+   "low": 71.2,
+   "likely": 92.0,
+   "high": 120.0
+  },
+  "gross_m2": {
+   "low": 76.9,
+   "likely": 99.4,
+   "high": 129.6
+  },
+  "usable_sqft": 736,
+  "gross_sqft": 1070
+ }
+}
